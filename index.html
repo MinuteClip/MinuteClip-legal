@@ -3,23 +3,119 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MinuteClip Scheduler</title>
+  <title>MinuteClip Scheduler · Turn long videos into TikTok clips</title>
+  <meta name="description" content="MinuteClip Scheduler is a desktop app that cuts long videos into vertical clips, plans a posting calendar and uploads the clips to TikTok as drafts through TikTok's official Content Posting API.">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:title" content="MinuteClip Scheduler">
+  <meta property="og:description" content="From long video to scheduled TikTok clips, on your own computer.">
+  <meta property="og:image" content="img/icon-512.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-  <header class="brand">Minute<span>Clip</span> Scheduler</header>
-  <h1>MinuteClip Scheduler</h1>
-  <p class="meta">A private content-planning tool for the MinuteClip TikTok account.</p>
-  <p>MinuteClip Scheduler is a desktop application run by the owner of the MinuteClip TikTok account. It prepares short vertical video clips, plans a weekly posting calendar and, with the account owner's authorization, uploads the clips to TikTok through TikTok's official APIs and shows their performance statistics.</p>
-  <p>The application is not offered to the public and is used only by its operator.</p>
-  <ul>
-    <li><a href="terms.html">Terms of Service</a></li>
-    <li><a href="privacy.html">Privacy Policy</a></li>
-  </ul>
-  <hr>
-  <p lang="it">Strumento privato di pianificazione dei contenuti per l'account TikTok MinuteClip. <a href="terms.html#it">Termini di servizio</a> · <a href="privacy.html#it">Informativa privacy</a></p>
-  <p>MinuteClip · <a href="mailto:stevalli94@gmail.com">Email</a></p>
+<nav class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="favicon-32.png" alt="" width="28" height="28"><b>Minute<span>Clip</span> Scheduler</b></a>
+    <div class="links">
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#tiktok">TikTok integration</a>
+      <a href="#faq">FAQ</a>
+      <a href="terms.html">Terms</a>
+      <a href="privacy.html">Privacy</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>From one long video to a week of TikTok clips.</h1>
+      <p class="lead">MinuteClip Scheduler is a desktop app that finds the best moments in your videos, cuts them into vertical 9:16 clips, plans when to post them and sends them to your TikTok account as drafts, ready for you to review and publish.</p>
+      <p class="cta"><a class="btn" href="#how">See how it works</a> <a class="btn ghost" href="#tiktok">TikTok integration</a></p>
+      <p class="small">Runs on macOS · Your videos never leave your computer except when you send a clip to TikTok.</p>
+    </div>
+    <img class="hero-icon" src="img/icon-512.png" alt="MinuteClip Scheduler app icon" width="256" height="256">
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="features">
+    <h2>Features</h2>
+    <div class="cards">
+      <div class="card"><h3>✂️ Smart clipping</h3><p>Import a video and MinuteClip analyses audio energy, pauses and scene changes to suggest the strongest moments. Cuts land on pauses or scene changes, so sentences are never cut in half.</p></div>
+      <div class="card"><h3>🎚️ You choose the part</h3><p>Pick any range of the video (for example from 3:00 to 5:00) and split it into a number of clips, or into one clip every N seconds. Adjust the start and end of every single clip.</p></div>
+      <div class="card"><h3>📱 Ready for vertical</h3><p>Each clip is rendered as 1080×1920 H.264 video with normalised loudness and checked automatically before it can be posted.</p></div>
+      <div class="card"><h3>🗓️ Posting calendar</h3><p>A weekly calendar proposes posting slots with different content strategies. Move, lock or cancel any slot; nothing is posted while scheduling is paused.</p></div>
+      <div class="card"><h3>🚀 Upload to TikTok</h3><p>Clips are sent to your TikTok account through TikTok's official Content Posting API as drafts. You finish and publish them in the TikTok app.</p></div>
+      <div class="card"><h3>📊 Performance</h3><p>After you publish, MinuteClip reads the basic statistics of your videos (views, likes, comments, shares) to show which clips and posting times work best.</p></div>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li>
+        <div><h3>1. Import a video</h3><p>Drop in a video you own or are licensed to use. MinuteClip analyses it in about a minute per hour of footage and proposes a few clips automatically.</p></div>
+        <img src="img/clips.jpg" alt="Clips page: imported videos and the generated vertical clips" loading="lazy" width="1600" height="1012">
+      </li>
+      <li>
+        <div><h3>2. Choose the part and how to split it</h3><p>Click a video to open the editor: preview it, drag the two handles to select a range, then choose either the number of clips or the length of each clip.</p></div>
+        <img src="img/editor.jpg" alt="Editor: video preview, range selection and split options" loading="lazy" width="1600" height="1012">
+      </li>
+      <li>
+        <div><h3>3. Plan the week</h3><p>Ready clips are assigned to the slots of the weekly calendar. You can also post any clip immediately with “Publish now”.</p></div>
+        <img src="img/calendar.jpg" alt="Weekly posting calendar with assigned clips" loading="lazy" width="1600" height="1012">
+      </li>
+      <li>
+        <div><h3>4. Review and publish on TikTok</h3><p>At the scheduled time the clip is uploaded to your TikTok account as a draft. TikTok sends you a notification in the app inbox: open it, edit the caption if you like, and tap Post. MinuteClip then detects the published video and tracks its statistics.</p></div>
+      </li>
+    </ol>
+    <p class="small">Screenshots taken from a test installation. Sample footage: <em>Tears of Steel</em> © Blender Foundation, mango.blender.org, licensed under CC BY 3.0.</p>
+  </section>
+
+  <section id="tiktok">
+    <h2>TikTok integration</h2>
+    <p>MinuteClip Scheduler connects to TikTok only through TikTok's official APIs, and only after you sign in with TikTok (Login Kit) and approve the requested permissions on TikTok's own consent screen. You can disconnect at any time from the app or from your TikTok settings.</p>
+    <table>
+      <tr><th>Permission</th><th>What MinuteClip uses it for</th></tr>
+      <tr><td><code>user.info.basic</code></td><td>Show which TikTok account is connected (display name and avatar).</td></tr>
+      <tr><td><code>video.upload</code></td><td>Upload a clip to your account as a draft. The video appears in your TikTok inbox and is published only when you post it yourself.</td></tr>
+      <tr><td><code>video.list</code></td><td>Find the videos you published from those drafts and read their public statistics for the analytics page.</td></tr>
+    </table>
+    <p>Access tokens are stored encrypted on your computer and are never sent to any server other than TikTok's.</p>
+  </section>
+
+  <section id="privacy-summary">
+    <h2>Your data stays with you</h2>
+    <p>MinuteClip Scheduler runs entirely on your own computer: there is no MinuteClip server and no account to create. Videos, clips, the calendar and statistics are stored locally. The only data that leaves your computer is what you send to TikTok (the clip and its caption) and the requests needed to read your own video statistics. Read the full <a href="privacy.html">Privacy Policy</a>.</p>
+  </section>
+
+  <section id="faq">
+    <h2>FAQ</h2>
+    <details><summary>Does MinuteClip post without my approval?</summary><p>No. Clips are uploaded as drafts: nothing appears on your profile until you open the draft in the TikTok app and post it.</p></details>
+    <details><summary>Which videos can I use?</summary><p>Only videos you own or are licensed to use, in line with the <a href="https://www.tiktok.com/community-guidelines" rel="noopener">TikTok Community Guidelines</a>. Videos under a Creative Commons Attribution licence can be used with credit to the author.</p></details>
+    <details><summary>What do I need to run it?</summary><p>A Mac with macOS, FFmpeg and a TikTok account. The app opens in its own window, with no browser and no sign-up; an internet connection is needed to talk to TikTok.</p></details>
+    <details><summary>Who can use it?</summary><p>MinuteClip Scheduler is currently used by the MinuteClip TikTok account and is not distributed publicly. Contact us if you are interested.</p></details>
+    <details><summary>How do I disconnect TikTok and delete my data?</summary><p>Click “Disconnect” in the app to revoke access and delete the stored tokens, or remove MinuteClip from the apps authorised in your TikTok settings. Deleting the app folder removes all local data.</p></details>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Questions, feedback or data requests: <a href="mailto:stevalli94@gmail.com">stevalli94@gmail.com</a>.</p>
+    <p lang="it" class="small">In italiano: MinuteClip Scheduler è un'app desktop che divide video lunghi in clip verticali, pianifica le pubblicazioni e le invia a TikTok come bozze tramite le API ufficiali. <a href="terms.html#it">Termini di servizio</a> · <a href="privacy.html#it">Informativa privacy</a></p>
+  </section>
 </main>
+
+<footer class="site">
+  <div class="wrap">
+    <span><img src="favicon-32.png" alt="" width="18" height="18"> © 2026 MinuteClip</span>
+    <a href="terms.html">Terms of Service</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="mailto:stevalli94@gmail.com">Contact</a>
+    <span class="muted">TikTok is a trademark of ByteDance Ltd. MinuteClip is not affiliated with TikTok.</span>
+  </div>
+</footer>
 </body>
 </html>
